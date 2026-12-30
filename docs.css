@@ -1,0 +1,26 @@
+/* Styles for the reference page only. Projects need just css/relax.css. */
+
+body > header, main { max-width: var(--container-lg); margin-inline: auto; padding: calc(var(--unit) * 3); }
+
+body > header {
+  & p { max-width: 38rem; margin-top: var(--unit); }
+  & nav ul { display: flex; flex-wrap: wrap; gap: var(--unit) calc(var(--unit) * 2); margin-top: calc(var(--unit) * 3); }
+}
+
+a { color: var(--ink-blue); }
+
+main > section {
+  padding-block: calc(var(--unit) * 4);
+  border-top: 1px solid var(--color-line);
+
+  & > * + * { margin-top: calc(var(--unit) * 2); }
+  & > p { max-width: 38rem; }
+}
+
+table { width: 100%; }
+th, td { padding: var(--unit) calc(var(--unit) * 2) var(--unit) 0; border-bottom: 1px solid var(--color-line); text-align: left; vertical-align: top; }
+th { width: 45%; font-weight: 400; }
+th code { white-space: nowrap; }
+thead th { font-weight: 600; }
+
+pre { padding: calc(var(--unit) * 2); overflow-x: auto; border: 1px solid var(--color-line); border-radius: var(--unit); }

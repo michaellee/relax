@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relax CSS</title>
+  <link rel="stylesheet" href="css/relax.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header>
+    <h1>Relax</h1>
+    <p>A CSS utility library based (loosely) on the 8-point grid and visual rhythm. It ain't perfect, but relax, it's just CSS.</p>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#start">Getting started</a></li>
+        <li><a href="#theme">Theming</a></li>
+        <li><a href="#responsive">Responsive classes</a></li>
+        <li><a href="#spacing">Spacing</a></li>
+        <li><a href="#display">Display</a></li>
+        <li><a href="#flexbox">Flexbox</a></li>
+        <li><a href="#grid">Grid</a></li>
+        <li><a href="#sizing">Sizing and containers</a></li>
+        <li><a href="#text">Text</a></li>
+        <li><a href="#colors">Colors</a></li>
+        <li><a href="#borders">Borders</a></li>
+        <li><a href="#position">Position and effects</a></li>
+        <li><a href="#overrides">Overrides</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="start">
+      <h2>Getting started</h2>
+      <p>Copy <code>css/relax.css</code> into your project and link it. There is nothing to install or build.</p>
+      <pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;/css/relax.css&quot;&gt;</code></pre>
+    </section>
+
+    <section id="theme">
+      <h2>Theming</h2>
+      <p>Redefine any token in your own CSS. Relax sits in a cascade layer, so your CSS wins wherever you load it.</p>
+      <pre><code>:root {
+  --color-blue: rebeccapurple;
+  --unit: 0.625rem;
+  color-scheme: light; /* turns dark mode off */
+}</code></pre>
+      <table>
+        <thead><tr><th scope="col">Token</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>--unit</code></th><td>The spacing step, 8px by default</td></tr>
+          <tr><th scope="row"><code>--color-white</code>, <code>--color-blue</code>, <code>--color-red</code>, <code>--color-green</code>, <code>--color-gray</code>, <code>--color-black</code></th><td>The palette</td></tr>
+          <tr><th scope="row"><code>--color-surface</code>, <code>--color-text</code>, <code>--color-line</code></th><td>Page background, text and borders; these follow light and dark mode</td></tr>
+          <tr><th scope="row"><code>--font-body</code>, <code>--font-code</code></th><td>Font stacks</td></tr>
+          <tr><th scope="row"><code>--text-xs</code>, <code>--text-sm</code>, <code>--text-base</code>, <code>--text-lg</code>, <code>--text-xl</code>, <code>--text-2xl</code></th><td>Text sizes</td></tr>
+          <tr><th scope="row"><code>--container-xs</code>, <code>--container-sm</code>, <code>--container-md</code>, <code>--container-lg</code>, <code>--container-xl</code></th><td>Container widths</td></tr>
+          <tr><th scope="row"><code>--shadow</code></th><td>The <code>shadow</code> class</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="responsive">
+      <h2>Responsive classes</h2>
+      <p>Put a prefix before a class to apply it from that width up.</p>
+      <p>Every prefix works with display, flexbox, grid, sizing, container, text alignment and text size classes. Spacing classes take <code>sm:</code>, <code>md:</code> and <code>lg:</code>.</p>
+      <ul class="grid gap2 sm:cols2 lg:cols4">
+        <li class="p2 b b-line r-sm">One</li>
+        <li class="p2 b b-line r-sm">Two</li>
+        <li class="p2 b b-line r-sm">Three</li>
+        <li class="p2 b b-line r-sm">Four</li>
+      </ul>
+      <pre><code>&lt;ul class=&quot;grid gap2 sm:cols2 lg:cols4&quot;&gt;</code></pre>
+      <table>
+        <thead><tr><th scope="col">Prefix</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>sm:</code></th><td>40rem (640px)</td></tr>
+          <tr><th scope="row"><code>md:</code></th><td>48rem (768px)</td></tr>
+          <tr><th scope="row"><code>lg:</code></th><td>64rem (1024px)</td></tr>
+          <tr><th scope="row"><code>xl:</code></th><td>80rem (1280px)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="spacing">
+      <h2>Spacing</h2>
+      <p>Steps are 0 to 10, plus halves up to 5.5. Each step is one <code>--unit</code>, so <code>mt2</code> is 16px and <code>mt0.5</code> is 4px. The narrower class wins: <code>p3 pt1</code> has a smaller top.</p>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>m2</code>, <code>p2</code></th><td>All sides</td></tr>
+          <tr><th scope="row"><code>mx2</code>, <code>px2</code></th><td>Left and right</td></tr>
+          <tr><th scope="row"><code>my2</code>, <code>py2</code></th><td>Top and bottom</td></tr>
+          <tr><th scope="row"><code>mt2</code>, <code>mr2</code>, <code>mb2</code>, <code>ml2</code></th><td>Margin on one side</td></tr>
+          <tr><th scope="row"><code>pt2</code>, <code>pr2</code>, <code>pb2</code>, <code>pl2</code></th><td>Padding on one side</td></tr>
+          <tr><th scope="row"><code>gap2</code>, <code>gapx2</code>, <code>gapy2</code></th><td>Gap between flex or grid items</td></tr>
+          <tr><th scope="row"><code>mauto</code>, <code>mxauto</code>, <code>mlauto</code>, <code>mrauto</code></th><td>Auto margins</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="display">
+      <h2>Display</h2>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>block</code>, <code>inline</code>, <code>inline-block</code>, <code>flex</code>, <code>inline-flex</code>, <code>grid</code></th><td>Sets <code>display</code></td></tr>
+          <tr><th scope="row"><code>hide</code></th><td>Hides the element</td></tr>
+          <tr><th scope="row"><code>visually-hidden</code></th><td>Hides it on screen but not from screen readers</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="flexbox">
+      <h2>Flexbox</h2>
+      <ul class="flex align-center justify-space-between p2 b b-line r-sm">
+        <li>Start</li>
+        <li>Middle</li>
+        <li>End</li>
+      </ul>
+      <pre><code>&lt;ul class=&quot;flex align-center justify-space-between p2&quot;&gt;</code></pre>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>flex-row</code>, <code>flex-column</code></th><td>Direction</td></tr>
+          <tr><th scope="row"><code>flex-wrap</code>, <code>flex-nowrap</code></th><td>Wrapping</td></tr>
+          <tr><th scope="row"><code>flex1</code>, <code>flex-none</code></th><td>Fill the space, or keep its own size</td></tr>
+          <tr><th scope="row"><code>justify-start</code>, <code>justify-center</code>, <code>justify-end</code>, <code>justify-space-between</code>, <code>justify-space-evenly</code></th><td><code>justify-content</code></td></tr>
+          <tr><th scope="row"><code>align-start</code>, <code>align-center</code>, <code>align-end</code>, <code>align-baseline</code>, <code>align-stretch</code></th><td><code>align-items</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="grid">
+      <h2>Grid</h2>
+      <ul class="grid cols12 gap1">
+        <li class="col8 p2 bg-blue white r-sm">col8</li>
+        <li class="col4 p2 bg-gray white r-sm">col4</li>
+      </ul>
+      <pre><code>&lt;ul class=&quot;grid cols12 gap1&quot;&gt;
+  &lt;li class=&quot;col8&quot;&gt;…&lt;/li&gt;
+  &lt;li class=&quot;col4&quot;&gt;…&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>cols1 … cols12</code></th><td>That many equal columns</td></tr>
+          <tr><th scope="row"><code>cols-auto</code></th><td>As many columns as fit; set <code>--col-min</code> to change the minimum width</td></tr>
+          <tr><th scope="row"><code>col1 … col12</code></th><td>Span that many columns</td></tr>
+          <tr><th scope="row"><code>col-full</code>, <code>col-reset</code></th><td>Span the full row, or undo a span</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="sizing">
+      <h2>Sizing and containers</h2>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>w25</code>, <code>w50</code>, <code>w75</code>, <code>w100</code>, <code>wauto</code></th><td>Width</td></tr>
+          <tr><th scope="row"><code>h100</code>, <code>minh-screen</code></th><td>Full height of the parent, or at least the screen</td></tr>
+          <tr><th scope="row"><code>container-xs</code>, <code>container-sm</code>, <code>container-md</code>, <code>container-lg</code>, <code>container-xl</code></th><td>Max width; add <code>mxauto</code> to center</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="text">
+      <h2>Text</h2>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>h1 … h6</code></th><td>Heading sizes on any element</td></tr>
+          <tr><th scope="row"><code>text-xs</code>, <code>text-sm</code>, <code>text-base</code>, <code>text-lg</code>, <code>text-xl</code>, <code>text-2xl</code></th><td>Text size</td></tr>
+          <tr><th scope="row"><code>text-left</code>, <code>text-center</code>, <code>text-right</code></th><td>Alignment</td></tr>
+          <tr><th scope="row"><code>thin</code>, <code>light</code>, <code>normal</code>, <code>semibold</code>, <code>bold</code>, <code>ultrabold</code></th><td>Weight</td></tr>
+          <tr><th scope="row"><code>italic</code>, <code>underline</code>, <code>no-underline</code>, <code>capitalize</code>, <code>uppercase</code>, <code>lowercase</code></th><td>Style</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="colors">
+      <h2>Colors</h2>
+      <p>Text colors lighten in dark mode so they stay readable. Backgrounds, fills and borders keep the exact palette color.</p>
+      <ul class="flex flex-wrap gap1">
+        <li class="p2 r-sm bg-white black">white</li>
+        <li class="p2 r-sm bg-blue white">blue</li>
+        <li class="p2 r-sm bg-red white">red</li>
+        <li class="p2 r-sm bg-green white">green</li>
+        <li class="p2 r-sm bg-gray white">gray</li>
+        <li class="p2 r-sm bg-black white">black</li>
+      </ul>
+      <ul class="flex flex-wrap gap2">
+        <li class="blue semibold">blue</li>
+        <li class="red semibold">red</li>
+        <li class="green semibold">green</li>
+        <li class="gray semibold">gray</li>
+      </ul>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>white</code>, <code>blue</code>, <code>red</code>, <code>green</code>, <code>gray</code>, <code>black</code></th><td>Text color</td></tr>
+          <tr><th scope="row"><code>bg-white</code>, <code>bg-blue</code>, <code>bg-red</code>, <code>bg-green</code>, <code>bg-gray</code>, <code>bg-black</code>, <code>bg-surface</code></th><td>Background</td></tr>
+          <tr><th scope="row"><code>fill-white</code>, <code>fill-blue</code>, <code>fill-red</code>, <code>fill-green</code>, <code>fill-gray</code>, <code>fill-black</code></th><td>SVG fill</td></tr>
+          <tr><th scope="row"><code>scheme-light</code>, <code>scheme-dark</code></th><td>Forces one part of the page light or dark</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="borders">
+      <h2>Borders</h2>
+      <ul class="grid gap2 cols2 md:cols4">
+        <li class="p2 b b-line">b b-line</li>
+        <li class="p2 bt4 b-blue">bt4 b-blue</li>
+        <li class="p2 b2 b-green r-md">b2 b-green r-md</li>
+        <li class="p2 b b-line bh-red">b b-line bh-red</li>
+      </ul>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>b</code>, <code>bt</code>, <code>br</code>, <code>bb</code>, <code>bl</code></th><td>1px border on all sides, or one</td></tr>
+          <tr><th scope="row"><code>b1 … b10</code>, <code>bt1 … bt10</code>, <code>and so on</code></th><td>Border that many pixels wide</td></tr>
+          <tr><th scope="row"><code>b-none</code></th><td>No border</td></tr>
+          <tr><th scope="row"><code>b-white</code>, <code>b-blue</code>, <code>b-red</code>, <code>b-green</code>, <code>b-gray</code>, <code>b-black</code>, <code>b-line</code></th><td>Border color</td></tr>
+          <tr><th scope="row"><code>bh-white</code>, <code>bh-blue</code>, <code>bh-red</code>, <code>bh-green</code>, <code>bh-gray</code>, <code>bh-black</code></th><td>Border color on hover</td></tr>
+          <tr><th scope="row"><code>r-sm</code>, <code>r-md</code>, <code>circle</code></th><td>Rounded corners</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="position">
+      <h2>Position and effects</h2>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code></th><td>Position</td></tr>
+          <tr><th scope="row"><code>t0</code>, <code>r0</code>, <code>b0</code>, <code>l0</code>, <code>inset0</code>, <code>t100</code></th><td>Offsets</td></tr>
+          <tr><th scope="row"><code>z1 … z10</code></th><td>Stacking order</td></tr>
+          <tr><th scope="row"><code>shadow</code></th><td>A soft shadow</td></tr>
+          <tr><th scope="row"><code>cursor-pointer</code>, <code>cursor-text</code>, <code>cursor-move</code>, <code>cursor-default</code>, <code>cursor-grab</code></th><td>Cursor</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="overrides">
+      <h2>Overrides</h2>
+      <p>Your own CSS beats Relax by default. When you need a class to win anyway, such as over a third-party widget, start it with <code>!</code>.</p>
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>!m2</code>, <code>!mx2</code>, <code>!mt2</code></th><td>Any margin class</td></tr>
+          <tr><th scope="row"><code>!bg-white</code>, <code>!bg-blue</code>, <code>!bg-red</code>, <code>!bg-green</code>, <code>!bg-gray</code>, <code>!bg-black</code></th><td>Background</td></tr>
+          <tr><th scope="row"><code>!fill-white</code>, <code>!fill-blue</code>, <code>!fill-red</code>, <code>!fill-green</code>, <code>!fill-gray</code>, <code>!fill-black</code></th><td>SVG fill</td></tr>
+          <tr><th scope="row"><code>!flex</code>, <code>!hide</code></th><td>Display</td></tr>
+          <tr><th scope="row"><code>!cursor-pointer</code>, <code>!cursor-text</code>, <code>!cursor-move</code>, <code>!cursor-default</code>, <code>!cursor-grab</code></th><td>Cursor</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
