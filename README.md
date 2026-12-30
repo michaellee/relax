@@ -10,6 +10,14 @@ It's one plain CSS file with no build step. Copy `css/relax.css` into your proje
 
 Open `index.html` in a browser to see every class.
 
+## Responsive by default
+
+- Spacing above step 3 and the larger text sizes scale with the screen. `p8` goes from 44px on a phone to 64px at 1024px.
+- `cols-auto` fits as many grid columns as there's room for, and `flex-stack` stacks its children when they run out of room.
+- For anything else, use the `sm:`, `md:`, `lg:` and `xl:` prefixes, which apply from that width up.
+
+To keep spacing fixed at every width, set `--unit-fluid: var(--unit)` on `:root`.
+
 ## Theming
 
 Redefine any token in your own CSS. Relax sits in a cascade layer, so your CSS wins wherever you load it.

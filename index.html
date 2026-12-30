@@ -48,10 +48,12 @@
         <thead><tr><th scope="col">Token</th><th scope="col">What it does</th></tr></thead>
         <tbody>
           <tr><th scope="row"><code>--unit</code></th><td>The spacing step, 8px by default</td></tr>
+          <tr><th scope="row"><code>--unit-fluid</code></th><td>How much each step above 3 adds; set it to <code>var(--unit)</code> for fixed spacing</td></tr>
+          <tr><th scope="row"><code>--space-0-5</code> … <code>--space-10</code></th><td>The spacing steps themselves</td></tr>
           <tr><th scope="row"><code>--color-white</code>, <code>--color-blue</code>, <code>--color-red</code>, <code>--color-green</code>, <code>--color-gray</code>, <code>--color-black</code></th><td>The palette</td></tr>
           <tr><th scope="row"><code>--color-surface</code>, <code>--color-text</code>, <code>--color-line</code></th><td>Page background, text and borders; these follow light and dark mode</td></tr>
           <tr><th scope="row"><code>--font-body</code>, <code>--font-code</code></th><td>Font stacks</td></tr>
-          <tr><th scope="row"><code>--text-xs</code>, <code>--text-sm</code>, <code>--text-base</code>, <code>--text-lg</code>, <code>--text-xl</code>, <code>--text-2xl</code></th><td>Text sizes</td></tr>
+          <tr><th scope="row"><code>--text-xs</code>, <code>--text-sm</code>, <code>--text-base</code>, <code>--text-lg</code>, <code>--text-xl</code>, <code>--text-2xl</code></th><td>Text sizes; <code>h1</code> uses <code>--text-2xl</code> and <code>h2</code> uses <code>--text-xl</code></td></tr>
           <tr><th scope="row"><code>--container-xs</code>, <code>--container-sm</code>, <code>--container-md</code>, <code>--container-lg</code>, <code>--container-xl</code></th><td>Container widths</td></tr>
           <tr><th scope="row"><code>--shadow</code></th><td>The <code>shadow</code> class</td></tr>
         </tbody>
@@ -60,8 +62,8 @@
 
     <section id="responsive">
       <h2>Responsive classes</h2>
-      <p>Put a prefix before a class to apply it from that width up.</p>
-      <p>Every prefix works with display, flexbox, grid, sizing, container, text alignment and text size classes. Spacing classes take <code>sm:</code>, <code>md:</code> and <code>lg:</code>.</p>
+      <p>Relax adapts to the screen by itself. Spacing above step 3 and the larger text sizes shrink on small screens, and <code>cols-auto</code> and <code>flex-stack</code> reflow when space runs out. For anything else, put a prefix before a class to apply it from that width up.</p>
+      <p>Every prefix works with display, flexbox, grid, sizing, container, position, text alignment and text size classes. Whole spacing steps take <code>sm:</code>, <code>md:</code> and <code>lg:</code>.</p>
       <ul class="grid gap2 sm:cols2 lg:cols4">
         <li class="p2 b b-line r-sm">One</li>
         <li class="p2 b b-line r-sm">Two</li>
@@ -82,7 +84,7 @@
 
     <section id="spacing">
       <h2>Spacing</h2>
-      <p>Steps are 0 to 10, plus halves up to 5.5. Each step is one <code>--unit</code>, so <code>mt2</code> is 16px and <code>mt0.5</code> is 4px. The narrower class wins: <code>p3 pt1</code> has a smaller top.</p>
+      <p>Steps are 0 to 10, plus halves up to 5.5. Each step is one <code>--unit</code>, so <code>mt2</code> is 16px and <code>mt0.5</code> is 4px. Steps above 3 are smaller on small screens: <code>mt8</code> goes from 44px on a phone to 64px at 1024px. The narrower class wins: <code>p3 pt1</code> has a smaller top.</p>
       <table>
         <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
         <tbody>
@@ -117,9 +119,15 @@
         <li>End</li>
       </ul>
       <pre><code>&lt;ul class=&quot;flex align-center justify-space-between p2&quot;&gt;</code></pre>
+      <ul class="flex-stack gap2">
+        <li class="p2 b b-line r-sm">Side by side with room</li>
+        <li class="p2 b b-line r-sm">Stacked without it</li>
+      </ul>
+      <pre><code>&lt;ul class="flex-stack gap2"&gt;</code></pre>
       <table>
         <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
         <tbody>
+          <tr><th scope="row"><code>flex-stack</code></th><td>Equal columns that stack when their container is narrower than 40rem; set <code>--stack-at</code> to change that</td></tr>
           <tr><th scope="row"><code>flex-row</code>, <code>flex-column</code></th><td>Direction</td></tr>
           <tr><th scope="row"><code>flex-wrap</code>, <code>flex-nowrap</code></th><td>Wrapping</td></tr>
           <tr><th scope="row"><code>flex1</code>, <code>flex-none</code></th><td>Fill the space, or keep its own size</td></tr>
@@ -230,7 +238,7 @@
       <table>
         <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
         <tbody>
-          <tr><th scope="row"><code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code></th><td>Position</td></tr>
+          <tr><th scope="row"><code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code></th><td>Position</td></tr>
           <tr><th scope="row"><code>t0</code>, <code>r0</code>, <code>b0</code>, <code>l0</code>, <code>inset0</code>, <code>t100</code></th><td>Offsets</td></tr>
           <tr><th scope="row"><code>z1 … z10</code></th><td>Stacking order</td></tr>
           <tr><th scope="row"><code>shadow</code></th><td>A soft shadow</td></tr>
