@@ -98,6 +98,8 @@
   /* An empty string, not none: Safari stops announcing lists styled with none */
   ol, ul, menu { list-style-type: ""; }
 
+  pre { overflow-x: auto; }
+
   table { border-collapse: collapse; }
   th { text-align: inherit; }
 
