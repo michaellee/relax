@@ -68,7 +68,7 @@
     <section id="responsive" class="grid cols1 gap2 py4 bt b-line">
       <h2>Responsive classes</h2>
       <p class="container-xs">Relax adapts to the screen by itself. Spacing above step 3 and the larger text sizes shrink on small screens, and <code>cols-auto</code> and <code>flex-stack</code> reflow when space runs out. For anything else, put a prefix before a class to apply it from that width up.</p>
-      <p class="container-xs">Every prefix works with display, flexbox, grid, sizing, container, position, text alignment and text size classes. Whole spacing steps take <code>sm:</code>, <code>md:</code> and <code>lg:</code>.</p>
+      <p class="container-xs">Every prefix works with display, flexbox, grid, sizing, container, position, overflow, text alignment and text size classes, and with adding or removing 1px borders. Whole spacing steps take <code>sm:</code>, <code>md:</code> and <code>lg:</code>.</p>
       <ul class="grid gap2 sm:cols2 lg:cols4">
         <li class="p2 b b-line r-sm">One</li>
         <li class="p2 b b-line r-sm">Two</li>
@@ -242,8 +242,8 @@
         <dd class="mb2 md:mb0">1px border on all sides, or one</dd>
         <dt class="flex flex-wrap gapx2"><code>b1 … b10</code> <code>bt1 … bt10</code> and so on</dt>
         <dd class="mb2 md:mb0">Border that many pixels wide</dd>
-        <dt class="flex flex-wrap gapx2"><code>b-none</code></dt>
-        <dd class="mb2 md:mb0">No border</dd>
+        <dt class="flex flex-wrap gapx2"><code>b-none</code> <code>bt-none</code> <code>br-none</code> <code>bb-none</code> <code>bl-none</code></dt>
+        <dd class="mb2 md:mb0">No border on all sides, or one; <code>bb md:bb-none</code> removes it from 48rem up</dd>
         <dt class="flex flex-wrap gapx2"><code>b-white</code> <code>b-blue</code> <code>b-red</code> <code>b-green</code> <code>b-gray</code> <code>b-black</code> <code>b-line</code></dt>
         <dd class="mb2 md:mb0">Border color</dd>
         <dt class="flex flex-wrap gapx2"><code>bh-white</code> <code>bh-blue</code> <code>bh-red</code> <code>bh-green</code> <code>bh-gray</code> <code>bh-black</code></dt>
@@ -262,6 +262,10 @@
         <dd class="mb2 md:mb0">Offsets</dd>
         <dt class="flex flex-wrap gapx2"><code>z1 … z10</code></dt>
         <dd class="mb2 md:mb0">Stacking order</dd>
+        <dt class="flex flex-wrap gapx2"><code>overflow-hidden</code> <code>overflow-auto</code> <code>overflow-visible</code></dt>
+        <dd class="mb2 md:mb0">What happens to content that doesn’t fit</dd>
+        <dt class="flex flex-wrap gapx2"><code>scroll-x</code> <code>scroll-y</code></dt>
+        <dd class="mb2 md:mb0">Scroll in one direction when content doesn’t fit, such as a wide table</dd>
         <dt class="flex flex-wrap gapx2"><code>shadow</code></dt>
         <dd class="mb2 md:mb0">A soft shadow</dd>
         <dt class="flex flex-wrap gapx2"><code>cursor-pointer</code> <code>cursor-text</code> <code>cursor-move</code> <code>cursor-default</code> <code>cursor-grab</code></dt>

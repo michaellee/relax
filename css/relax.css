@@ -657,6 +657,10 @@
   .bl9 { border-left-style: solid; border-left-width: 9px; }
   .bl10 { border-left-style: solid; border-left-width: 10px; }
 
+  .bt-none { border-top-style: none; }
+  .br-none { border-right-style: none; }
+  .bb-none { border-bottom-style: none; }
+  .bl-none { border-left-style: none; }
   .b-none { border-style: none; }
 
   .b-white { border-color: var(--color-white); }
@@ -702,6 +706,14 @@
   .z8 { z-index: 8; }
   .z9 { z-index: 9; }
   .z10 { z-index: 10; }
+
+  /* Overflow: .scroll-x and .scroll-y scroll only when the content is too big */
+
+  .overflow-hidden { overflow: hidden; }
+  .overflow-auto { overflow: auto; }
+  .overflow-visible { overflow: visible; }
+  .scroll-x { overflow-x: auto; }
+  .scroll-y { overflow-y: auto; }
 
   /* Effects */
 
@@ -1163,6 +1175,17 @@
     .sm\:text-xl { font-size: var(--text-xl); }
     .sm\:text-2xl { font-size: var(--text-2xl); }
 
+    .sm\:b { border-style: solid; border-width: 1px; }
+    .sm\:bt { border-top-style: solid; border-top-width: 1px; }
+    .sm\:br { border-right-style: solid; border-right-width: 1px; }
+    .sm\:bb { border-bottom-style: solid; border-bottom-width: 1px; }
+    .sm\:bl { border-left-style: solid; border-left-width: 1px; }
+    .sm\:bt-none { border-top-style: none; }
+    .sm\:br-none { border-right-style: none; }
+    .sm\:bb-none { border-bottom-style: none; }
+    .sm\:bl-none { border-left-style: none; }
+    .sm\:b-none { border-style: none; }
+
     .sm\:static { position: static; }
     .sm\:relative { position: relative; }
     .sm\:absolute { position: absolute; }
@@ -1174,6 +1197,12 @@
     .sm\:l0 { left: 0; }
     .sm\:t100 { top: 100%; }
     .sm\:inset0 { inset: 0; }
+
+    .sm\:overflow-hidden { overflow: hidden; }
+    .sm\:overflow-auto { overflow: auto; }
+    .sm\:overflow-visible { overflow: visible; }
+    .sm\:scroll-x { overflow-x: auto; }
+    .sm\:scroll-y { overflow-y: auto; }
   }
 }
 
@@ -1467,6 +1496,17 @@
     .md\:text-xl { font-size: var(--text-xl); }
     .md\:text-2xl { font-size: var(--text-2xl); }
 
+    .md\:b { border-style: solid; border-width: 1px; }
+    .md\:bt { border-top-style: solid; border-top-width: 1px; }
+    .md\:br { border-right-style: solid; border-right-width: 1px; }
+    .md\:bb { border-bottom-style: solid; border-bottom-width: 1px; }
+    .md\:bl { border-left-style: solid; border-left-width: 1px; }
+    .md\:bt-none { border-top-style: none; }
+    .md\:br-none { border-right-style: none; }
+    .md\:bb-none { border-bottom-style: none; }
+    .md\:bl-none { border-left-style: none; }
+    .md\:b-none { border-style: none; }
+
     .md\:static { position: static; }
     .md\:relative { position: relative; }
     .md\:absolute { position: absolute; }
@@ -1478,6 +1518,12 @@
     .md\:l0 { left: 0; }
     .md\:t100 { top: 100%; }
     .md\:inset0 { inset: 0; }
+
+    .md\:overflow-hidden { overflow: hidden; }
+    .md\:overflow-auto { overflow: auto; }
+    .md\:overflow-visible { overflow: visible; }
+    .md\:scroll-x { overflow-x: auto; }
+    .md\:scroll-y { overflow-y: auto; }
   }
 }
 
@@ -1771,6 +1817,17 @@
     .lg\:text-xl { font-size: var(--text-xl); }
     .lg\:text-2xl { font-size: var(--text-2xl); }
 
+    .lg\:b { border-style: solid; border-width: 1px; }
+    .lg\:bt { border-top-style: solid; border-top-width: 1px; }
+    .lg\:br { border-right-style: solid; border-right-width: 1px; }
+    .lg\:bb { border-bottom-style: solid; border-bottom-width: 1px; }
+    .lg\:bl { border-left-style: solid; border-left-width: 1px; }
+    .lg\:bt-none { border-top-style: none; }
+    .lg\:br-none { border-right-style: none; }
+    .lg\:bb-none { border-bottom-style: none; }
+    .lg\:bl-none { border-left-style: none; }
+    .lg\:b-none { border-style: none; }
+
     .lg\:static { position: static; }
     .lg\:relative { position: relative; }
     .lg\:absolute { position: absolute; }
@@ -1782,6 +1839,12 @@
     .lg\:l0 { left: 0; }
     .lg\:t100 { top: 100%; }
     .lg\:inset0 { inset: 0; }
+
+    .lg\:overflow-hidden { overflow: hidden; }
+    .lg\:overflow-auto { overflow: auto; }
+    .lg\:overflow-visible { overflow: visible; }
+    .lg\:scroll-x { overflow-x: auto; }
+    .lg\:scroll-y { overflow-y: auto; }
   }
 }
 
@@ -1866,6 +1929,17 @@
     .xl\:text-xl { font-size: var(--text-xl); }
     .xl\:text-2xl { font-size: var(--text-2xl); }
 
+    .xl\:b { border-style: solid; border-width: 1px; }
+    .xl\:bt { border-top-style: solid; border-top-width: 1px; }
+    .xl\:br { border-right-style: solid; border-right-width: 1px; }
+    .xl\:bb { border-bottom-style: solid; border-bottom-width: 1px; }
+    .xl\:bl { border-left-style: solid; border-left-width: 1px; }
+    .xl\:bt-none { border-top-style: none; }
+    .xl\:br-none { border-right-style: none; }
+    .xl\:bb-none { border-bottom-style: none; }
+    .xl\:bl-none { border-left-style: none; }
+    .xl\:b-none { border-style: none; }
+
     .xl\:static { position: static; }
     .xl\:relative { position: relative; }
     .xl\:absolute { position: absolute; }
@@ -1877,5 +1951,11 @@
     .xl\:l0 { left: 0; }
     .xl\:t100 { top: 100%; }
     .xl\:inset0 { inset: 0; }
+
+    .xl\:overflow-hidden { overflow: hidden; }
+    .xl\:overflow-auto { overflow: auto; }
+    .xl\:overflow-visible { overflow: visible; }
+    .xl\:scroll-x { overflow-x: auto; }
+    .xl\:scroll-y { overflow-y: auto; }
   }
 }
