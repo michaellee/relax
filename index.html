@@ -21,6 +21,7 @@
         <li><a class="blue" href="#grid">Grid</a></li>
         <li><a class="blue" href="#sizing">Sizing and containers</a></li>
         <li><a class="blue" href="#text">Text</a></li>
+        <li><a class="blue" href="#tables">Tables</a></li>
         <li><a class="blue" href="#colors">Colors</a></li>
         <li><a class="blue" href="#borders">Borders</a></li>
         <li><a class="blue" href="#position">Position and effects</a></li>
@@ -198,6 +199,30 @@
         <dt class="flex flex-wrap gapx2"><code>italic</code> <code>underline</code> <code>no-underline</code> <code>capitalize</code> <code>uppercase</code> <code>lowercase</code></dt>
         <dd class="mb2 md:mb0">Style</dd>
       </dl>
+    </section>
+
+    <section id="tables" class="grid cols1 gap2 py4 bt b-line">
+      <h2>Tables</h2>
+      <p class="container-xs">Tables get padding and a line under each row without any classes. Wrap one in <code>scroll-x</code> if it could be too wide for a phone.</p>
+      <figure class="scroll-x">
+        <table class="w100">
+          <caption>How padding grows with the screen</caption>
+          <thead>
+            <tr><th scope="col">Class</th><th scope="col" class="text-right">At 360px</th><th scope="col" class="text-right">At 1024px</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><code>p2</code></th><td class="text-right">16px</td><td class="text-right">16px</td></tr>
+            <tr><th scope="row"><code>p4</code></th><td class="text-right">28px</td><td class="text-right">32px</td></tr>
+            <tr><th scope="row"><code>p6</code></th><td class="text-right">36px</td><td class="text-right">48px</td></tr>
+            <tr><th scope="row"><code>p8</code></th><td class="text-right">44px</td><td class="text-right">64px</td></tr>
+            <tr><th scope="row"><code>p10</code></th><td class="text-right">52px</td><td class="text-right">80px</td></tr>
+          </tbody>
+        </table>
+      </figure>
+      <pre class="p2 b b-line r-md"><code>&lt;figure class="scroll-x"&gt;
+  &lt;table class="w100"&gt;…&lt;/table&gt;
+&lt;/figure&gt;</code></pre>
+      <p class="container-xs">Lines belong to the row, so put border classes on the <code>tr</code>: <code>b-none</code> removes its line and <code>b-blue</code> colors it.</p>
     </section>
 
     <section id="colors" class="grid cols1 gap2 py4 bt b-line">

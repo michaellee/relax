@@ -131,6 +131,14 @@
 
   code, kbd, samp, pre { font-family: var(--font-code); font-size: 0.9em; }
 
+  /* Lines are on the row, so .b-none or .b-blue on a <tr> changes them */
+  tr { border-bottom: 1px solid var(--color-line); }
+  thead tr { border-bottom-width: 2px; }
+  th, td { padding: var(--space-1) var(--space-2); vertical-align: top; }
+  th { font-weight: 600; }
+  table { font-variant-numeric: tabular-nums; }
+  caption { padding: var(--space-1) var(--space-2); text-align: start; }
+
   :focus-visible { outline: 2px solid var(--ink-blue); outline-offset: 2px; }
 }
 
