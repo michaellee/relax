@@ -46,14 +46,14 @@
 
     --color-white: #f9f9fa;
     --color-blue: #006fbe;
-    --color-red: #d2202f;
-    --color-green: #007d34;
-    --color-gray: #606e79;
+    --color-red: #c62f3d;
+    --color-green: #028154;
+    --color-gray: #666e75;
     --color-black: #1d1f20;
 
     --color-surface: light-dark(var(--color-white), var(--color-black));
     --color-text: light-dark(var(--color-black), var(--color-white));
-    --color-line: light-dark(#d5dade, #41484e);
+    --color-line: light-dark(#d6dadd, #43484d);
 
     --font-body: system-ui, sans-serif;
     --font-code: ui-monospace, monospace;
