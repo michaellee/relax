@@ -44,26 +44,49 @@
   --unit: 0.625rem;
   color-scheme: light; /* turns dark mode off */
 }</code></pre>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>--unit</code></dt>
-        <dd class="mb2 md:mb0">The spacing step, 8px by default</dd>
-        <dt class="flex flex-wrap gapx2"><code>--unit-fluid</code></dt>
-        <dd class="mb2 md:mb0">How much each step above 3 adds; set it to <code>var(--unit)</code> for fixed spacing</dd>
-        <dt class="flex flex-wrap gapx2"><code>--space-0-5</code> … <code>--space-10</code></dt>
-        <dd class="mb2 md:mb0">The spacing steps themselves</dd>
-        <dt class="flex flex-wrap gapx2"><code>--color-white</code> <code>--color-blue</code> <code>--color-red</code> <code>--color-green</code> <code>--color-gray</code> <code>--color-black</code></dt>
-        <dd class="mb2 md:mb0">The palette</dd>
-        <dt class="flex flex-wrap gapx2"><code>--color-surface</code> <code>--color-text</code> <code>--color-line</code></dt>
-        <dd class="mb2 md:mb0">Page background, text and borders; these follow light and dark mode</dd>
-        <dt class="flex flex-wrap gapx2"><code>--font-body</code> <code>--font-code</code></dt>
-        <dd class="mb2 md:mb0">Font stacks</dd>
-        <dt class="flex flex-wrap gapx2"><code>--text-xs</code> <code>--text-sm</code> <code>--text-base</code> <code>--text-lg</code> <code>--text-xl</code> <code>--text-2xl</code></dt>
-        <dd class="mb2 md:mb0">Text sizes; <code>h1</code> uses <code>--text-2xl</code> and <code>h2</code> uses <code>--text-xl</code></dd>
-        <dt class="flex flex-wrap gapx2"><code>--container-xs</code> <code>--container-sm</code> <code>--container-md</code> <code>--container-lg</code> <code>--container-xl</code></dt>
-        <dd class="mb2 md:mb0">Container widths</dd>
-        <dt class="flex flex-wrap gapx2"><code>--shadow</code></dt>
-        <dd class="mb2 md:mb0">The <code>shadow</code> class</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Token</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--unit</code></p></th>
+            <td>The spacing step, 8px by default</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--unit-fluid</code></p></th>
+            <td>How much each step above 3 adds; set it to <code>var(--unit)</code> for fixed spacing</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--space-0-5</code> … <code>--space-10</code></p></th>
+            <td>The spacing steps themselves</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--color-white</code> <code>--color-blue</code> <code>--color-red</code> <code>--color-green</code> <code>--color-gray</code> <code>--color-black</code></p></th>
+            <td>The palette</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--color-surface</code> <code>--color-text</code> <code>--color-line</code></p></th>
+            <td>Page background, text and borders; these follow light and dark mode</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--font-body</code> <code>--font-code</code></p></th>
+            <td>Font stacks</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--text-xs</code> <code>--text-sm</code> <code>--text-base</code> <code>--text-lg</code> <code>--text-xl</code> <code>--text-2xl</code></p></th>
+            <td>Text sizes; <code>h1</code> uses <code>--text-2xl</code> and <code>h2</code> uses <code>--text-xl</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--container-xs</code> <code>--container-sm</code> <code>--container-md</code> <code>--container-lg</code> <code>--container-xl</code></p></th>
+            <td>Container widths</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--shadow</code></p></th>
+            <td>The <code>shadow</code> class</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="responsive" class="grid cols1 gap2 py4 bt b-line">
@@ -77,49 +100,92 @@
         <li class="p2 b b-line r-sm">Four</li>
       </ul>
       <pre class="p2 b b-line r-md"><code>&lt;ul class=&quot;grid gap2 sm:cols2 lg:cols4&quot;&gt;</code></pre>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>sm:</code></dt>
-        <dd class="mb2 md:mb0">40rem (640px)</dd>
-        <dt class="flex flex-wrap gapx2"><code>md:</code></dt>
-        <dd class="mb2 md:mb0">48rem (768px)</dd>
-        <dt class="flex flex-wrap gapx2"><code>lg:</code></dt>
-        <dd class="mb2 md:mb0">64rem (1024px)</dd>
-        <dt class="flex flex-wrap gapx2"><code>xl:</code></dt>
-        <dd class="mb2 md:mb0">80rem (1280px)</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Prefix</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>sm:</code></p></th>
+            <td>40rem (640px)</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>md:</code></p></th>
+            <td>48rem (768px)</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>lg:</code></p></th>
+            <td>64rem (1024px)</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>xl:</code></p></th>
+            <td>80rem (1280px)</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="spacing" class="grid cols1 gap2 py4 bt b-line">
       <h2>Spacing</h2>
       <p class="container-xs">Steps are 0 to 10, plus halves up to 5.5. Each step is one <code>--unit</code>, so <code>mt2</code> is 16px and <code>mt0.5</code> is 4px. Steps above 3 are smaller on small screens: <code>mt8</code> goes from 44px on a phone to 64px at 1024px. The narrower class wins: <code>p3 pt1</code> has a smaller top.</p>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>m2</code> <code>p2</code></dt>
-        <dd class="mb2 md:mb0">All sides</dd>
-        <dt class="flex flex-wrap gapx2"><code>mx2</code> <code>px2</code></dt>
-        <dd class="mb2 md:mb0">Left and right</dd>
-        <dt class="flex flex-wrap gapx2"><code>my2</code> <code>py2</code></dt>
-        <dd class="mb2 md:mb0">Top and bottom</dd>
-        <dt class="flex flex-wrap gapx2"><code>mt2</code> <code>mr2</code> <code>mb2</code> <code>ml2</code></dt>
-        <dd class="mb2 md:mb0">Margin on one side</dd>
-        <dt class="flex flex-wrap gapx2"><code>pt2</code> <code>pr2</code> <code>pb2</code> <code>pl2</code></dt>
-        <dd class="mb2 md:mb0">Padding on one side</dd>
-        <dt class="flex flex-wrap gapx2"><code>gap2</code> <code>gapx2</code> <code>gapy2</code></dt>
-        <dd class="mb2 md:mb0">Gap between flex or grid items</dd>
-        <dt class="flex flex-wrap gapx2"><code>mauto</code> <code>mxauto</code> <code>mlauto</code> <code>mrauto</code></dt>
-        <dd class="mb2 md:mb0">Auto margins</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>m2</code> <code>p2</code></p></th>
+            <td>All sides</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>mx2</code> <code>px2</code></p></th>
+            <td>Left and right</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>my2</code> <code>py2</code></p></th>
+            <td>Top and bottom</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>mt2</code> <code>mr2</code> <code>mb2</code> <code>ml2</code></p></th>
+            <td>Margin on one side</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>pt2</code> <code>pr2</code> <code>pb2</code> <code>pl2</code></p></th>
+            <td>Padding on one side</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>gap2</code> <code>gapx2</code> <code>gapy2</code></p></th>
+            <td>Gap between flex or grid items</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>mauto</code> <code>mxauto</code> <code>mlauto</code> <code>mrauto</code></p></th>
+            <td>Auto margins</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="display" class="grid cols1 gap2 py4 bt b-line">
       <h2>Display</h2>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>block</code> <code>inline</code> <code>inline-block</code> <code>flex</code> <code>inline-flex</code> <code>grid</code></dt>
-        <dd class="mb2 md:mb0">Sets <code>display</code></dd>
-        <dt class="flex flex-wrap gapx2"><code>hide</code></dt>
-        <dd class="mb2 md:mb0">Hides the element</dd>
-        <dt class="flex flex-wrap gapx2"><code>visually-hidden</code></dt>
-        <dd class="mb2 md:mb0">Hides it on screen but not from screen readers</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>block</code> <code>inline</code> <code>inline-block</code> <code>flex</code> <code>inline-flex</code> <code>grid</code></p></th>
+            <td>Sets <code>display</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>hide</code></p></th>
+            <td>Hides the element</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>visually-hidden</code></p></th>
+            <td>Hides it on screen but not from screen readers</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="flexbox" class="grid cols1 gap2 py4 bt b-line">
@@ -135,20 +201,37 @@
         <li class="p2 b b-line r-sm">Stacked without it</li>
       </ul>
       <pre class="p2 b b-line r-md"><code>&lt;ul class="flex-stack gap2"&gt;</code></pre>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>flex-stack</code></dt>
-        <dd class="mb2 md:mb0">Equal columns that stack when their container is narrower than 40rem; set <code>--stack-at</code> to change that</dd>
-        <dt class="flex flex-wrap gapx2"><code>flex-row</code> <code>flex-column</code></dt>
-        <dd class="mb2 md:mb0">Direction</dd>
-        <dt class="flex flex-wrap gapx2"><code>flex-wrap</code> <code>flex-nowrap</code></dt>
-        <dd class="mb2 md:mb0">Wrapping</dd>
-        <dt class="flex flex-wrap gapx2"><code>flex1</code> <code>flex-none</code></dt>
-        <dd class="mb2 md:mb0">Fill the space, or keep its own size</dd>
-        <dt class="flex flex-wrap gapx2"><code>justify-start</code> <code>justify-center</code> <code>justify-end</code> <code>justify-space-between</code> <code>justify-space-evenly</code></dt>
-        <dd class="mb2 md:mb0"><code>justify-content</code></dd>
-        <dt class="flex flex-wrap gapx2"><code>align-start</code> <code>align-center</code> <code>align-end</code> <code>align-baseline</code> <code>align-stretch</code></dt>
-        <dd class="mb2 md:mb0"><code>align-items</code></dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>flex-stack</code></p></th>
+            <td>Equal columns that stack when their container is narrower than 40rem; set <code>--stack-at</code> to change that</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>flex-row</code> <code>flex-column</code></p></th>
+            <td>Direction</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>flex-wrap</code> <code>flex-nowrap</code></p></th>
+            <td>Wrapping</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>flex1</code> <code>flex-none</code></p></th>
+            <td>Fill the space, or keep its own size</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>justify-start</code> <code>justify-center</code> <code>justify-end</code> <code>justify-space-between</code> <code>justify-space-evenly</code></p></th>
+            <td><code>justify-content</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>align-start</code> <code>align-center</code> <code>align-end</code> <code>align-baseline</code> <code>align-stretch</code></p></th>
+            <td><code>align-items</code></td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="grid" class="grid cols1 gap2 py4 bt b-line">
@@ -161,44 +244,83 @@
   &lt;li class=&quot;col8&quot;&gt;…&lt;/li&gt;
   &lt;li class=&quot;col4&quot;&gt;…&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>cols1 … cols12</code></dt>
-        <dd class="mb2 md:mb0">That many equal columns</dd>
-        <dt class="flex flex-wrap gapx2"><code>cols-auto</code></dt>
-        <dd class="mb2 md:mb0">As many columns as fit; set <code>--col-min</code> to change the minimum width</dd>
-        <dt class="flex flex-wrap gapx2"><code>col1 … col12</code></dt>
-        <dd class="mb2 md:mb0">Span that many columns</dd>
-        <dt class="flex flex-wrap gapx2"><code>col-full</code> <code>col-reset</code></dt>
-        <dd class="mb2 md:mb0">Span the full row, or undo a span</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>cols1 … cols12</code></p></th>
+            <td>That many equal columns</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>cols-auto</code></p></th>
+            <td>As many columns as fit; set <code>--col-min</code> to change the minimum width</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>col1 … col12</code></p></th>
+            <td>Span that many columns</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>col-full</code> <code>col-reset</code></p></th>
+            <td>Span the full row, or undo a span</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="sizing" class="grid cols1 gap2 py4 bt b-line">
       <h2>Sizing and containers</h2>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>w25</code> <code>w50</code> <code>w75</code> <code>w100</code> <code>wauto</code></dt>
-        <dd class="mb2 md:mb0">Width</dd>
-        <dt class="flex flex-wrap gapx2"><code>h100</code> <code>minh-screen</code></dt>
-        <dd class="mb2 md:mb0">Full height of the parent, or at least the screen</dd>
-        <dt class="flex flex-wrap gapx2"><code>container-xs</code> <code>container-sm</code> <code>container-md</code> <code>container-lg</code> <code>container-xl</code></dt>
-        <dd class="mb2 md:mb0">Max width; add <code>mxauto</code> to center</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>w25</code> <code>w50</code> <code>w75</code> <code>w100</code> <code>wauto</code></p></th>
+            <td>Width</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>h100</code> <code>minh-screen</code></p></th>
+            <td>Full height of the parent, or at least the screen</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>container-xs</code> <code>container-sm</code> <code>container-md</code> <code>container-lg</code> <code>container-xl</code></p></th>
+            <td>Max width; add <code>mxauto</code> to center</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="text" class="grid cols1 gap2 py4 bt b-line">
       <h2>Text</h2>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>h1 … h6</code></dt>
-        <dd class="mb2 md:mb0">Heading sizes on any element</dd>
-        <dt class="flex flex-wrap gapx2"><code>text-xs</code> <code>text-sm</code> <code>text-base</code> <code>text-lg</code> <code>text-xl</code> <code>text-2xl</code></dt>
-        <dd class="mb2 md:mb0">Text size</dd>
-        <dt class="flex flex-wrap gapx2"><code>text-left</code> <code>text-center</code> <code>text-right</code></dt>
-        <dd class="mb2 md:mb0">Alignment</dd>
-        <dt class="flex flex-wrap gapx2"><code>thin</code> <code>light</code> <code>normal</code> <code>semibold</code> <code>bold</code> <code>ultrabold</code></dt>
-        <dd class="mb2 md:mb0">Weight</dd>
-        <dt class="flex flex-wrap gapx2"><code>italic</code> <code>underline</code> <code>no-underline</code> <code>capitalize</code> <code>uppercase</code> <code>lowercase</code></dt>
-        <dd class="mb2 md:mb0">Style</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>h1 … h6</code></p></th>
+            <td>Heading sizes on any element</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>text-xs</code> <code>text-sm</code> <code>text-base</code> <code>text-lg</code> <code>text-xl</code> <code>text-2xl</code></p></th>
+            <td>Text size</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>text-left</code> <code>text-center</code> <code>text-right</code></p></th>
+            <td>Alignment</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>thin</code> <code>light</code> <code>normal</code> <code>semibold</code> <code>bold</code> <code>ultrabold</code></p></th>
+            <td>Weight</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>italic</code> <code>underline</code> <code>no-underline</code> <code>capitalize</code> <code>uppercase</code> <code>lowercase</code></p></th>
+            <td>Style</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="tables" class="grid cols1 gap2 py4 bt b-line">
@@ -242,16 +364,29 @@
         <li class="green semibold">green</li>
         <li class="gray semibold">gray</li>
       </ul>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>white</code> <code>blue</code> <code>red</code> <code>green</code> <code>gray</code> <code>black</code></dt>
-        <dd class="mb2 md:mb0">Text color</dd>
-        <dt class="flex flex-wrap gapx2"><code>bg-white</code> <code>bg-blue</code> <code>bg-red</code> <code>bg-green</code> <code>bg-gray</code> <code>bg-black</code> <code>bg-surface</code></dt>
-        <dd class="mb2 md:mb0">Background</dd>
-        <dt class="flex flex-wrap gapx2"><code>fill-white</code> <code>fill-blue</code> <code>fill-red</code> <code>fill-green</code> <code>fill-gray</code> <code>fill-black</code></dt>
-        <dd class="mb2 md:mb0">SVG fill</dd>
-        <dt class="flex flex-wrap gapx2"><code>scheme-light</code> <code>scheme-dark</code></dt>
-        <dd class="mb2 md:mb0">Forces one part of the page light or dark</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>white</code> <code>blue</code> <code>red</code> <code>green</code> <code>gray</code> <code>black</code></p></th>
+            <td>Text color</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>bg-white</code> <code>bg-blue</code> <code>bg-red</code> <code>bg-green</code> <code>bg-gray</code> <code>bg-black</code> <code>bg-surface</code></p></th>
+            <td>Background</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>fill-white</code> <code>fill-blue</code> <code>fill-red</code> <code>fill-green</code> <code>fill-gray</code> <code>fill-black</code></p></th>
+            <td>SVG fill</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>scheme-light</code> <code>scheme-dark</code></p></th>
+            <td>Forces one part of the page light or dark</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="borders" class="grid cols1 gap2 py4 bt b-line">
@@ -262,57 +397,108 @@
         <li class="p2 b2 b-green r-md">b2 b-green r-md</li>
         <li class="p2 b b-line bh-red">b b-line bh-red</li>
       </ul>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>b</code> <code>bt</code> <code>br</code> <code>bb</code> <code>bl</code></dt>
-        <dd class="mb2 md:mb0">1px border on all sides, or one</dd>
-        <dt class="flex flex-wrap gapx2"><code>b1 … b10</code> <code>bt1 … bt10</code> and so on</dt>
-        <dd class="mb2 md:mb0">Border that many pixels wide</dd>
-        <dt class="flex flex-wrap gapx2"><code>b-none</code> <code>bt-none</code> <code>br-none</code> <code>bb-none</code> <code>bl-none</code></dt>
-        <dd class="mb2 md:mb0">No border on all sides, or one; <code>bb md:bb-none</code> removes it from 48rem up</dd>
-        <dt class="flex flex-wrap gapx2"><code>b-white</code> <code>b-blue</code> <code>b-red</code> <code>b-green</code> <code>b-gray</code> <code>b-black</code> <code>b-line</code></dt>
-        <dd class="mb2 md:mb0">Border color</dd>
-        <dt class="flex flex-wrap gapx2"><code>bh-white</code> <code>bh-blue</code> <code>bh-red</code> <code>bh-green</code> <code>bh-gray</code> <code>bh-black</code></dt>
-        <dd class="mb2 md:mb0">Border color on hover</dd>
-        <dt class="flex flex-wrap gapx2"><code>r-sm</code> <code>r-md</code> <code>circle</code></dt>
-        <dd class="mb2 md:mb0">Rounded corners</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>b</code> <code>bt</code> <code>br</code> <code>bb</code> <code>bl</code></p></th>
+            <td>1px border on all sides, or one</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>b1 … b10</code> <code>bt1 … bt10</code> and so on</p></th>
+            <td>Border that many pixels wide</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>b-none</code> <code>bt-none</code> <code>br-none</code> <code>bb-none</code> <code>bl-none</code></p></th>
+            <td>No border on all sides, or one; <code>bb md:bb-none</code> removes it from 48rem up</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>b-white</code> <code>b-blue</code> <code>b-red</code> <code>b-green</code> <code>b-gray</code> <code>b-black</code> <code>b-line</code></p></th>
+            <td>Border color</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>bh-white</code> <code>bh-blue</code> <code>bh-red</code> <code>bh-green</code> <code>bh-gray</code> <code>bh-black</code></p></th>
+            <td>Border color on hover</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>r-sm</code> <code>r-md</code> <code>circle</code></p></th>
+            <td>Rounded corners</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="position" class="grid cols1 gap2 py4 bt b-line">
       <h2>Position and effects</h2>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>static</code> <code>relative</code> <code>absolute</code> <code>fixed</code> <code>sticky</code></dt>
-        <dd class="mb2 md:mb0">Position</dd>
-        <dt class="flex flex-wrap gapx2"><code>t0</code> <code>r0</code> <code>b0</code> <code>l0</code> <code>inset0</code> <code>t100</code></dt>
-        <dd class="mb2 md:mb0">Offsets</dd>
-        <dt class="flex flex-wrap gapx2"><code>z1 … z10</code></dt>
-        <dd class="mb2 md:mb0">Stacking order</dd>
-        <dt class="flex flex-wrap gapx2"><code>overflow-hidden</code> <code>overflow-auto</code> <code>overflow-visible</code></dt>
-        <dd class="mb2 md:mb0">What happens to content that doesn’t fit</dd>
-        <dt class="flex flex-wrap gapx2"><code>scroll-x</code> <code>scroll-y</code></dt>
-        <dd class="mb2 md:mb0">Scroll in one direction when content doesn’t fit, such as a wide table</dd>
-        <dt class="flex flex-wrap gapx2"><code>shadow</code></dt>
-        <dd class="mb2 md:mb0">A soft shadow</dd>
-        <dt class="flex flex-wrap gapx2"><code>cursor-pointer</code> <code>cursor-text</code> <code>cursor-move</code> <code>cursor-default</code> <code>cursor-grab</code></dt>
-        <dd class="mb2 md:mb0">Cursor</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>static</code> <code>relative</code> <code>absolute</code> <code>fixed</code> <code>sticky</code></p></th>
+            <td>Position</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>t0</code> <code>r0</code> <code>b0</code> <code>l0</code> <code>inset0</code> <code>t100</code></p></th>
+            <td>Offsets</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>z1 … z10</code></p></th>
+            <td>Stacking order</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>overflow-hidden</code> <code>overflow-auto</code> <code>overflow-visible</code></p></th>
+            <td>What happens to content that doesn’t fit</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>scroll-x</code> <code>scroll-y</code></p></th>
+            <td>Scroll in one direction when content doesn’t fit, such as a wide table</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>shadow</code></p></th>
+            <td>A soft shadow</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>cursor-pointer</code> <code>cursor-text</code> <code>cursor-move</code> <code>cursor-default</code> <code>cursor-grab</code></p></th>
+            <td>Cursor</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="overrides" class="grid cols1 gap2 py4 bt b-line">
       <h2>Overrides</h2>
       <p class="container-xs">Your own CSS beats Relax by default. When you need a class to win anyway, such as over a third-party widget, start it with <code>!</code>.</p>
-      <dl class="grid md:cols2 gapx3 gapy1">
-        <dt class="flex flex-wrap gapx2"><code>!m2</code> <code>!mx2</code> <code>!mt2</code></dt>
-        <dd class="mb2 md:mb0">Any margin class</dd>
-        <dt class="flex flex-wrap gapx2"><code>!bg-white</code> <code>!bg-blue</code> <code>!bg-red</code> <code>!bg-green</code> <code>!bg-gray</code> <code>!bg-black</code></dt>
-        <dd class="mb2 md:mb0">Background</dd>
-        <dt class="flex flex-wrap gapx2"><code>!fill-white</code> <code>!fill-blue</code> <code>!fill-red</code> <code>!fill-green</code> <code>!fill-gray</code> <code>!fill-black</code></dt>
-        <dd class="mb2 md:mb0">SVG fill</dd>
-        <dt class="flex flex-wrap gapx2"><code>!flex</code> <code>!hide</code></dt>
-        <dd class="mb2 md:mb0">Display</dd>
-        <dt class="flex flex-wrap gapx2"><code>!cursor-pointer</code> <code>!cursor-text</code> <code>!cursor-move</code> <code>!cursor-default</code> <code>!cursor-grab</code></dt>
-        <dd class="mb2 md:mb0">Cursor</dd>
-      </dl>
+      <table class="w100">
+        <thead>
+          <tr><th scope="col" class="w50">Class</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>!m2</code> <code>!mx2</code> <code>!mt2</code></p></th>
+            <td>Any margin class</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>!bg-white</code> <code>!bg-blue</code> <code>!bg-red</code> <code>!bg-green</code> <code>!bg-gray</code> <code>!bg-black</code></p></th>
+            <td>Background</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>!fill-white</code> <code>!fill-blue</code> <code>!fill-red</code> <code>!fill-green</code> <code>!fill-gray</code> <code>!fill-black</code></p></th>
+            <td>SVG fill</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>!flex</code> <code>!hide</code></p></th>
+            <td>Display</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>!cursor-pointer</code> <code>!cursor-text</code> <code>!cursor-move</code> <code>!cursor-default</code> <code>!cursor-grab</code></p></th>
+            <td>Cursor</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
   </main>
 </body>
