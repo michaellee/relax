@@ -70,8 +70,8 @@
             <td>Page background, text and borders; these follow light and dark mode</td>
           </tr>
           <tr>
-            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--font-body</code> <code>--font-code</code></p></th>
-            <td>Font stacks</td>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--font-sans</code> <code>--font-serif</code> <code>--font-body</code> <code>--font-code</code></p></th>
+            <td>Font stacks; <code>--font-body</code> is <code>--font-sans</code> unless you change it</td>
           </tr>
           <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>--text-xs</code> <code>--text-sm</code> <code>--text-base</code> <code>--text-lg</code> <code>--text-xl</code> <code>--text-2xl</code></p></th>
@@ -223,6 +223,10 @@
             <td>Fill the space, or keep its own size</td>
           </tr>
           <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>grow</code> <code>grow0</code> <code>shrink</code> <code>shrink0</code></p></th>
+            <td>Turn growing or shrinking on or off</td>
+          </tr>
+          <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>justify-start</code> <code>justify-center</code> <code>justify-end</code> <code>justify-space-between</code> <code>justify-space-evenly</code></p></th>
             <td><code>justify-content</code></td>
           </tr>
@@ -319,6 +323,14 @@
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>italic</code> <code>underline</code> <code>no-underline</code> <code>capitalize</code> <code>uppercase</code> <code>lowercase</code></p></th>
             <td>Style</td>
           </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>sans-serif</code> <code>serif</code></p></th>
+            <td>Font</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>select</code> <code>select-none</code></p></th>
+            <td>Select everything in one click, or make text unselectable</td>
+          </tr>
         </tbody>
       </table>
     </section>
@@ -373,12 +385,20 @@
             <td>Text color</td>
           </tr>
           <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>hover-white</code> <code>hover-blue</code> <code>hover-red</code> <code>hover-green</code> <code>hover-gray</code> <code>hover-black</code></p></th>
+            <td>Text color on hover</td>
+          </tr>
+          <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>bg-white</code> <code>bg-blue</code> <code>bg-red</code> <code>bg-green</code> <code>bg-gray</code> <code>bg-black</code> <code>bg-surface</code></p></th>
             <td>Background</td>
           </tr>
           <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>fill-white</code> <code>fill-blue</code> <code>fill-red</code> <code>fill-green</code> <code>fill-gray</code> <code>fill-black</code></p></th>
             <td>SVG fill</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>hover-fill-white</code> <code>hover-fill-blue</code> <code>hover-fill-red</code> <code>hover-fill-green</code> <code>hover-fill-gray</code> <code>hover-fill-black</code></p></th>
+            <td>SVG fill on hover</td>
           </tr>
           <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>scheme-light</code> <code>scheme-dark</code></p></th>
@@ -422,7 +442,7 @@
             <td>Border color on hover</td>
           </tr>
           <tr>
-            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>r-sm</code> <code>r-md</code> <code>circle</code></p></th>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>r-sm</code> <code>r-md</code> <code>r-lg</code> <code>circle</code></p></th>
             <td>Rounded corners</td>
           </tr>
         </tbody>
@@ -459,6 +479,10 @@
           <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>shadow</code></p></th>
             <td>A soft shadow</td>
+          </tr>
+          <tr>
+            <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>o0</code> <code>o25</code> <code>o50</code> <code>o75</code> <code>o100</code></p></th>
+            <td>Opacity, as a percentage</td>
           </tr>
           <tr>
             <th scope="row"><p class="flex flex-wrap gapx2 normal"><code>cursor-pointer</code> <code>cursor-text</code> <code>cursor-move</code> <code>cursor-default</code> <code>cursor-grab</code></p></th>
